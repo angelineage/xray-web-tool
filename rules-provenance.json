@@ -1,21 +1,21 @@
 {
-  "fetched_at_utc": "2026-12-02T16:21:48.309386+00:00",
+  "fetched_at_utc": "2026-12-03T20:41:05.010491+00:00",
   "policy": "upstream-merged-v1",
   "sources": {
     "gfw_abp": {
       "url": "https://raw.githubusercontent.com/Loukky/gfwlist-by-loukky/master/gfwlist.txt",
-      "sha256": "249fa1f9a6d046da2a7a2e339f7e0042b78ac026a23601dba64f819e903d38d5",
-      "bytes": 111333
+      "sha256": "1df158281af6da7437272340206dabc26eb76ffee28c48f9d31ada5129d34bfd",
+      "bytes": 111354
     },
     "gfw_extra": {
       "url": "https://raw.githubusercontent.com/pexcn/daily/gh-pages/gfwlist/gfwlist.txt",
-      "sha256": "a65b2de254a8fab59dcfc1f65e0b5736b5f527bed51c498638019e48905bbc31",
+      "sha256": "5832fed4dbb35ea0163a70722e3437b46f72056f425bb4b5b910df82bf03ccf4",
       "bytes": 60332
     },
     "china": {
       "url": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf",
-      "sha256": "614aa9da0bc26c4d956778ffc0657ac21cfde87f869d5c2430d660d5dd1dbb59",
-      "bytes": 4013247
+      "sha256": "04e4ca36cd3c840f4552270483ff5c1894de55719d0ff7cf6fa5724e1adf0f6f",
+      "bytes": 4009444
     },
     "apple": {
       "url": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/apple.china.conf",
@@ -29,13 +29,13 @@
     },
     "misaka": {
       "url": "https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt",
-      "sha256": "6a30e4cf6f615e2f26b3909a5bf0651be69e2a375283497aa885b07ab6e00615",
-      "bytes": 60349
+      "sha256": "8267ddc70981e6a409ad593843bf2e4116c178baa25949eb8a0690f7cb05cc8e",
+      "bytes": 60363
     },
     "apnic": {
       "url": "https://ftp.apnic.net/stats/apnic/delegated-apnic-latest",
-      "sha256": "de39b78ab140a86bf2d1d8c70e6f9e8b0a7b159cd5cc828233980a7bbcd240da",
-      "bytes": 4366321
+      "sha256": "3dc592ddc0851707a4cbd44dd91506a56c0be51c1de030e0bb124d7ea3b5e542",
+      "bytes": 4366995
     },
     "17mon": {
       "url": "https://raw.githubusercontent.com/17mon/china_ip_list/master/china_ip_list.txt",
@@ -54,8 +54,8 @@
     }
   },
   "counts": {
-    "gfwlist": 6708,
-    "chnlist": 109782,
+    "gfwlist": 6709,
+    "chnlist": 109685,
     "chnroute": 6907
   },
   "applied": true
