@@ -16,12 +16,12 @@
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-12-03 00:21",
-    "md5": "ab4e6b6841316a0201359f6b26423ea0",
-    "count": "6907",
-    "count_ip": "357085624",
+    "date": "2026-12-08 14:51",
+    "md5": "dd265eead0f2ebca61f8efff346e9386",
+    "count": "6903",
+    "count_ip": "357084600",
     "source": "merged",
-    "sha256": "51096e9d925d7874086546efdba33c49a17b66c2e2a5cd856470954e584af5b7"
+    "sha256": "3ae5f1849a851b8a5fb05e9f67769522f8e4f999040b01f3a410814aca9ac913"
   },
   "chnroute6": {
     "name": "chnroute6.txt",
