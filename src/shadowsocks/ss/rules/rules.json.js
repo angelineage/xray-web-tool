@@ -1,10 +1,10 @@
 {
   "gfwlist": {
     "name": "gfwlist.gz",
-    "date": "2026-12-12 18:42",
-    "md5": "70e6ef7662908dceb0e124baf16a0db1",
-    "count": "6714",
-    "sha256": "fa9498e73358b4bf972687ebbcd2912dac15bae724f9333298cf0af88ec03ca4"
+    "date": "2026-12-16 17:18",
+    "md5": "e329525d14c4e5ac7102cd2098ba7ff3",
+    "count": "6713",
+    "sha256": "5d6b1b579b33c1038791f14abdc9aff020e0ad456e77f03800508738bb56492b"
   },
   "chnlist": {
     "name": "chnlist.gz",
