@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-17T01:33:10.541368+00:00",
+  "fetched_at_utc": "2026-12-17T23:46:49.347846+00:00",
   "policy": "upstream-merged-v1",
   "sources": {
     "gfw_abp": {
@@ -9,13 +9,13 @@
     },
     "gfw_extra": {
       "url": "https://raw.githubusercontent.com/pexcn/daily/gh-pages/gfwlist/gfwlist.txt",
-      "sha256": "3dc3b006adf5de0d3f0b114978b87043893cc0e4df76a400a465ba0d248aca9c",
-      "bytes": 60403
+      "sha256": "8155fc7c638913c950cf593ee85a24df23546952b043f0d68d5737981e888bc1",
+      "bytes": 60416
     },
     "china": {
       "url": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf",
-      "sha256": "ff465956aa52629abce144d93235db4068838ca706f7b45781cf52a1872d47cf",
-      "bytes": 3948802
+      "sha256": "d0e5d5755e7682be8f74c44dc24ec2a6ca11f1f2734cd98dfd264e3b4152b1fe",
+      "bytes": 3947422
     },
     "apple": {
       "url": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/apple.china.conf",
@@ -29,13 +29,13 @@
     },
     "misaka": {
       "url": "https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt",
-      "sha256": "6cb2144c694c4883f41b8481c0cd29a65058e4ec95e252f8c375177805022a97",
-      "bytes": 59955
+      "sha256": "7aa96d129876f849fd7372565d7f443812fa5aca7a917ce01d0e26f52d474c24",
+      "bytes": 59942
     },
     "apnic": {
       "url": "https://ftp.apnic.net/stats/apnic/delegated-apnic-latest",
-      "sha256": "3a737db1fb5e5cb3d0198825ebca49ddf4327440344c26ecf53490b911a6f5be",
-      "bytes": 4374177
+      "sha256": "187f4a4c78359be2ee76be02675c1035f8a46109b5cfa734f7dbb3b0e24e8a5f",
+      "bytes": 4374598
     },
     "17mon": {
       "url": "https://raw.githubusercontent.com/17mon/china_ip_list/master/china_ip_list.txt",
@@ -55,8 +55,8 @@
   },
   "counts": {
     "gfwlist": 6713,
-    "chnlist": 108153,
-    "chnroute": 6900
+    "chnlist": 108115,
+    "chnroute": 6901
   },
   "applied": true
 }
