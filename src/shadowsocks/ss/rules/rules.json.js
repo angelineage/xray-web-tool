@@ -1,18 +1,18 @@
 {
   "gfwlist": {
     "name": "gfwlist.gz",
-    "date": "2026-12-16 17:18",
-    "md5": "e329525d14c4e5ac7102cd2098ba7ff3",
-    "count": "6713",
-    "sha256": "5d6b1b579b33c1038791f14abdc9aff020e0ad456e77f03800508738bb56492b"
+    "date": "2026-12-19 07:50",
+    "md5": "a0cca3ec2fe4dc1d6f16b088ff7ee4b3",
+    "count": "6716",
+    "sha256": "bad1082452abd13a7da933278a689748c26003fbf3eb981a5192143fa8a8db5f"
   },
   "chnlist": {
     "name": "chnlist.gz",
-    "date": "2026-12-18 07:46",
-    "md5": "53cafd777245d200ebe598d558c29989",
-    "count": "108115",
+    "date": "2026-12-19 07:50",
+    "md5": "57b92552b4a3a1bea3777405029e5c43",
+    "count": "108087",
     "note": "merged from dnsmasq-china-list",
-    "sha256": "ce87e264729ad0e12d889f7e3f0ea5705562a7175cd5200848a4c99884111fb2"
+    "sha256": "a38969a6b8c7d61efb115b7ffec4ff4e60305c7a5cd1b41db3a6a453675f950f"
   },
   "chnroute": {
     "name": "chnroute.txt",
