@@ -8,20 +8,20 @@
   },
   "chnlist": {
     "name": "chnlist.gz",
-    "date": "2026-12-19 07:50",
-    "md5": "57b92552b4a3a1bea3777405029e5c43",
-    "count": "108087",
+    "date": "2026-12-21 07:46",
+    "md5": "0545ce1b7aaadd5984767d9bbe5ec9dd",
+    "count": "107997",
     "note": "merged from dnsmasq-china-list",
-    "sha256": "a38969a6b8c7d61efb115b7ffec4ff4e60305c7a5cd1b41db3a6a453675f950f"
+    "sha256": "5a26a0a527c1923fd9f66b1dd9a2cfe83b8df8b2ceddfdfcb968a028e951e43b"
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-12-18 07:46",
-    "md5": "4df31d84021b7a6b51d1de20769cba5c",
-    "count": "6901",
-    "count_ip": "357080760",
+    "date": "2026-12-21 07:46",
+    "md5": "2ce87426e7d2b123a354e864dcfc01cc",
+    "count": "6900",
+    "count_ip": "357080504",
     "source": "merged",
-    "sha256": "0bf2bc6a238863d86f7029cd72e67316cacbb0f3ed879e7977697df3cd672beb"
+    "sha256": "1eb67f4bf2f3921583a96ee4b87dbbcccd681afd39f724eb68bca50da7eb0d6e"
   },
   "chnroute6": {
     "name": "chnroute6.txt",
